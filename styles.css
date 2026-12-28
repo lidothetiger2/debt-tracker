@@ -163,3 +163,4 @@ footer a:hover{text-decoration:underline}
 .order .hp{display:none}
 .order .note{font-size:13.5px;color:var(--muted);margin:14px 0 0;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:860px){.order .fields{grid-template-columns:1fr}}
+.order-cta{margin:22px 0 0;text-align:center}
